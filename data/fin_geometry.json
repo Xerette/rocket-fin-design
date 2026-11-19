@@ -1,0 +1,16 @@
+{
+  "name": "Fins - 3x 3D printed PETG clipped delta, through-the-wall",
+  "count": 3,
+  "root_chord": 0.127,
+  "tip_chord": 0.0508,
+  "sweep": 0.07619999999999999,
+  "span": 0.08889999999999999,
+  "thickness": 0.0039878,
+  "offset_from_aft_end": 0.0127,
+  "tab_height": 0.011811000000000002,
+  "tab_length": 0.10794999999999999,
+  "material": "PETG (3D print, 100% infill)",
+  "density": 1270.0,
+  "body_radius": 0.028701999999999995,
+  "rocket_length": 1.1176
+}

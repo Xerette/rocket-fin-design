@@ -1,0 +1,208 @@
+{
+  "fin": {
+    "root_chord_mm": 127.0,
+    "tip_chord_mm": 50.8,
+    "span_mm": 88.89999999999999,
+    "sweep_mm": 76.19999999999999,
+    "thickness_mm": 3.9877999999999996,
+    "area_cm2": 79.03210000000001,
+    "aspect_ratio": 0.9999999999999998,
+    "taper": 0.39999999999999997,
+    "t_over_c": 0.0314,
+    "eps_aft_centroid": 0.37857142857142845
+  },
+  "flight": {
+    "max_airspeed": 140.403,
+    "apogee": 676.837,
+    "max_q": 11975.648963467498,
+    "t_max_airspeed": 1.107
+  },
+  "ascent_check": {
+    "apogee_1d": 677.9560118274824,
+    "vmax_1d": 140.48580554891493,
+    "apogee_openrocket": 676.837,
+    "vmax_openrocket": 140.403
+  },
+  "current_4mm": {
+    "TN 4197|low": {
+      "margin": 1.1428126763497253,
+      "flutter_speed": 160.45432819753046,
+      "airspeed": 140.403,
+      "t": 1.107
+    },
+    "TN 4197|nom": {
+      "margin": 1.337022487632286,
+      "flutter_speed": 187.72196833103584,
+      "airspeed": 140.403,
+      "t": 1.107
+    },
+    "TN 4197|high": {
+      "margin": 1.4753648211124044,
+      "flutter_speed": 207.1456469786449,
+      "airspeed": 140.403,
+      "t": 1.107
+    },
+    "aft centroid|low": {
+      "margin": 0.9286907853379602,
+      "flutter_speed": 130.39097233380562,
+      "airspeed": 140.403,
+      "t": 1.107
+    },
+    "aft centroid|nom": {
+      "margin": 1.0865126802931613,
+      "flutter_speed": 152.5496398512007,
+      "airspeed": 140.403,
+      "t": 1.107
+    },
+    "aft centroid|high": {
+      "margin": 1.1989346484634025,
+      "flutter_speed": 168.3340214482071,
+      "airspeed": 140.403,
+      "t": 1.107
+    },
+    "extra 1/2|low": {
+      "margin": 1.6161811861456759,
+      "flutter_speed": 226.91668707841131,
+      "airspeed": 140.403,
+      "t": 1.107
+    },
+    "extra 1/2|nom": {
+      "margin": 1.8908353352073926,
+      "flutter_speed": 265.4789535691235,
+      "airspeed": 140.403,
+      "t": 1.107
+    },
+    "extra 1/2|high": {
+      "margin": 2.0864809394653174,
+      "flutter_speed": 292.94818334374895,
+      "airspeed": 140.403,
+      "t": 1.107
+    }
+  },
+  "thickness_for_target_mm": {
+    "PETG|TN 4197|low": 4.720094911948977,
+    "PETG|TN 4197|nom": 4.2833900652563885,
+    "PETG|TN 4197|high": 4.028986684360455,
+    "PETG|aft centroid|low": 5.361102224989138,
+    "PETG|aft centroid|nom": 4.869237953951376,
+    "PETG|aft centroid|high": 4.58248859954746,
+    "PETG|extra 1/2|low": 3.8063376444485244,
+    "PETG|extra 1/2|nom": 3.449584103674883,
+    "PETG|extra 1/2|high": 3.2422788346879146,
+    "PLA|aft centroid|nom": 4.087354899927129
+  },
+  "recommendation": {
+    "recommended": {
+      "thickness_mm": 5.5,
+      "margin_worst": 1.5641232256103113,
+      "margin_TN4197_nom": 2.2518452418023065,
+      "added_mass_g": 45.534202157219994,
+      "apogee": 653.3126028593224,
+      "apogee_loss_m": 23.524397140677593,
+      "vmax": 135.02697543652985,
+      "stability_cal_before": 3.6582816528464934,
+      "stability_cal_after": 3.4122732028778624
+    },
+    "if_G_measured_nominal": {
+      "thickness_mm": 5.0,
+      "margin_worst": 1.5660041940009009,
+      "margin_TN4197_nom": 1.9270670845191944,
+      "added_mass_g": 30.478587107220022,
+      "apogee": 661.0950070954328,
+      "apogee_loss_m": 15.741992904567155,
+      "vmax": 136.76444858385364,
+      "stability_cal_before": 3.6582816528464934,
+      "stability_cal_after": 3.491353418550234
+    }
+  },
+  "gust": {
+    "N": 29.31006680634529,
+    "alpha_deg": 3.6436497251040696,
+    "q": 11975.648963467498,
+    "v": 140.403,
+    "mach": 0.413,
+    "cn_alpha": 2.6095612199153133,
+    "K": 1.244060475161987,
+    "arm": 0.038099999999999995
+  },
+  "fea": {
+    "current|handling 50 N at tip": {
+      "peak_bending_MPa": 21.491556788305537,
+      "peak_at_chord_frac": 0.8428442211055276,
+      "mean_bending_MPa": 13.31509661159637,
+      "beam_theory_MPa": 12.961933592710091,
+      "peak_over_beam": 1.6580517586043322,
+      "peak_von_mises_MPa": 17.934931143988813,
+      "tip_deflection_mm": 15.188019105470852,
+      "safety_factor": 2.7917940329315063,
+      "ndof": 47775
+    },
+    "current|gust at max airspeed (x1.5)": {
+      "peak_bending_MPa": 4.471519641480892,
+      "peak_at_chord_frac": 0.8378391959798994,
+      "mean_bending_MPa": 3.142118686821073,
+      "beam_theory_MPa": 3.0638287487583504,
+      "peak_over_beam": 1.4594548221055186,
+      "peak_von_mises_MPa": 3.7297910871787914,
+      "tip_deflection_mm": 2.3337389923275804,
+      "safety_factor": 13.418257060395918,
+      "ndof": 47775
+    },
+    "recommended|handling 50 N at tip": {
+      "peak_bending_MPa": 10.563479987196974,
+      "peak_at_chord_frac": 0.8378391959798994,
+      "mean_bending_MPa": 6.724187227435756,
+      "beam_theory_MPa": 6.763729049200586,
+      "peak_over_beam": 1.5617834349005282,
+      "peak_von_mises_MPa": 9.316594670180317,
+      "tip_deflection_mm": 5.813808855486656,
+      "safety_factor": 5.679946388190302,
+      "ndof": 47775
+    },
+    "recommended|gust at max airspeed (x1.5)": {
+      "peak_bending_MPa": 2.1662690069536534,
+      "peak_at_chord_frac": 0.822824120603015,
+      "mean_bending_MPa": 1.5500643291928022,
+      "beam_theory_MPa": 1.561240454002303,
+      "peak_over_beam": 1.3875306660164584,
+      "peak_von_mises_MPa": 1.9128794131864695,
+      "tip_deflection_mm": 0.8936831464407538,
+      "safety_factor": 27.69739113997474,
+      "ndof": 47775
+    }
+  },
+  "tip_break_load_N": {
+    "current|handling 50 N at tip": 139.58970164657532,
+    "recommended|handling 50 N at tip": 283.9973194095151
+  },
+  "mesh_convergence": [
+    {
+      "mesh": "12x9x1",
+      "ndof": 4275,
+      "peak_bending_MPa": 18.725631718018647,
+      "mean_bending_MPa": 11.61922883209168,
+      "tip_deflection_mm": 14.994617549384595
+    },
+    {
+      "mesh": "24x18x1",
+      "ndof": 16317,
+      "peak_bending_MPa": 21.293550605061444,
+      "mean_bending_MPa": 13.019442017603106,
+      "tip_deflection_mm": 15.14357243006618
+    },
+    {
+      "mesh": "32x24x2",
+      "ndof": 47775,
+      "peak_bending_MPa": 21.491556788305537,
+      "mean_bending_MPa": 13.31509661159637,
+      "tip_deflection_mm": 15.188019105470852
+    },
+    {
+      "mesh": "40x30x2",
+      "ndof": 74115,
+      "peak_bending_MPa": 20.993573079804605,
+      "mean_bending_MPa": 12.95823725043387,
+      "tip_deflection_mm": 15.204108906850225
+    }
+  ]
+}
