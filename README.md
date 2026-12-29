@@ -1,8 +1,11 @@
 # Rocket Fin Design Study: Flutter, Strength and FEA for 3D-Printed Fins
 
 My Level 1 rocket (54 mm airframe, AeroTech H128W) was designed with three 4 mm 3D-printed PETG fins.
-Before printing them I checked whether they are thick enough, from the OpenRocket flight data through
+This study checks whether they are thick enough before I print them, from the OpenRocket flight data through
 a flutter calculation to a 3D finite element model.
+
+**Who did what:** I designed the rocket and its fins. An AI agent (Claude) wrote the flutter, loads and finite
+element code in this repository. The [Checks](#checks) section shows what the results were compared with.
 
 **Result: the 4 mm fins are strong enough, but not stiff enough.** They carry a 50 N handling load at a
 safety factor of 2.8, but their flutter margin is only 0.93 to 1.20 (flutter speed over top speed) on
